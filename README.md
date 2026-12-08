@@ -16,6 +16,23 @@ export FLASHALPHA_API_KEY="your_key_here"
 python notebooks/tier-a-hooks/01-gex-dashboard.py
 ```
 
+## Run in Colab
+
+Open a notebook in Google Colab with one click. Get a free API key at
+[flashalpha.com](https://flashalpha.com/?utm_source=github&utm_medium=readme&utm_campaign=repo-flashalpha-examples&utm_content=colab-notebooks),
+then add it in Colab as a secret named `FLASHALPHA_API_KEY` (key icon in the left
+sidebar) and turn on notebook access. Outside Colab, the notebooks read the
+`FLASHALPHA_API_KEY` environment variable or ask for the key.
+
+| Notebook | What it shows | Plan | Requests per run |
+|---|---|---|---|
+| [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FlashAlpha-lab/flashalpha-examples/blob/main/notebooks/spy_gex_key_levels.ipynb) [SPY gamma exposure and key levels](notebooks/spy_gex_key_levels.ipynb) | GEX by strike with the call wall, put wall and gamma flip | Free (uses NVDA there, because SPY needs Basic) | 3, or 2 on Growth and higher |
+| [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FlashAlpha-lab/flashalpha-examples/blob/main/notebooks/spy_0dte_view.ipynb) [SPY 0DTE view](notebooks/spy_0dte_view.ipynb) | Expected move, pin risk and 0DTE GEX by strike | Growth | 1 |
+| [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FlashAlpha-lab/flashalpha-examples/blob/main/notebooks/spy_iv_term_structure_skew.ipynb) [SPY IV term structure and skew](notebooks/spy_iv_term_structure_skew.ipynb) | At-the-money IV by expiry, and IV skew at 7, 30 and 90 days | Free | 1 |
+
+The notebooks ship without outputs: run one to see today's numbers. The account
+check at the top of each notebook does not count toward your daily requests.
+
 ## Catalog
 
 See [COOKBOOK.md](COOKBOOK.md) for the full catalog (added in Phase 1+).
