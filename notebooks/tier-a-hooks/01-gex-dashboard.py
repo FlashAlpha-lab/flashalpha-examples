@@ -32,10 +32,10 @@
 import os
 
 import matplotlib
+
 matplotlib.use("Agg")  # headless-safe; remove if running interactively
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mticker
-
 from flashalpha import FlashAlpha
 
 fa = FlashAlpha(os.environ["FLASHALPHA_API_KEY"])
