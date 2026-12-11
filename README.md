@@ -10,6 +10,11 @@ Every recipe is a **jupytext-paired** `(.py + .ipynb)` file with executed
 outputs committed. Open any recipe in Colab via its badge, or `pip install
 flashalpha` and run the `.py` directly.
 
+> **Official repository.** This is the official FlashAlpha cookbook. Only repositories under
+> [github.com/FlashAlpha-lab](https://github.com/FlashAlpha-lab) are official. FlashAlpha never asks you to
+> download an archive, type an archive password, or run a program as administrator. If a copy of this
+> repository asks you to, do not run it, and [report it to GitHub](https://github.com/contact/report-abuse).
+
 ```bash
 pip install flashalpha matplotlib numpy
 export FLASHALPHA_API_KEY="your_key_here"
