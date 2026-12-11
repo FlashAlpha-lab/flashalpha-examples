@@ -13,7 +13,7 @@ flashalpha` and run the `.py` directly.
 > **Official repository.** This is the official FlashAlpha cookbook. Only repositories under
 > [github.com/FlashAlpha-lab](https://github.com/FlashAlpha-lab) are official. FlashAlpha never asks you to
 > download an archive, type an archive password, or run a program as administrator. If a copy of this
-> repository asks you to, do not run it, and [report it to GitHub](https://github.com/contact/report-abuse).
+> repository asks you to, do not run it, and [report it to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam#reporting-a-repository).
 
 ```bash
 pip install flashalpha matplotlib numpy
