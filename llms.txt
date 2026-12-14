@@ -1,6 +1,6 @@
 # FlashAlpha Cookbook
 
-> Production Python recipes for gamma exposure, dealer positioning, SVI vol surfaces, VRP, 0DTE, strategy signals, earnings analytics, multi-leg structures, and unusual flow — every recipe is a jupytext-paired `(.py + .ipynb)` file with executed outputs committed, runs in Colab via a one-click badge, and is enforced by a 5-layer test pyramid that doubles as a downstream integration test suite for the FlashAlpha API + SDK.
+> Production Python recipes for gamma exposure, dealer positioning, SVI vol surfaces, VRP, 0DTE, strategy signals, earnings analytics, multi-leg structures, and unusual flow — every recipe is a jupytext-paired `(.py + .ipynb)` file that ships without saved outputs and shows results when run with your own key, runs in Colab via a one-click badge, and is enforced by a 5-layer test pyramid that doubles as a downstream integration test suite for the FlashAlpha API + SDK.
 
 The repository at https://github.com/FlashAlpha-lab/flashalpha-examples hosts the cookbook itself. The FlashAlpha API it calls is documented separately at https://lab.flashalpha.com/llms.txt — both the live surface (`api.flashalpha.com`) and the historical replay surface (`historical.flashalpha.com`) return identical response shapes; backtest recipes use historical, real-time recipes use live.
 
@@ -24,7 +24,7 @@ export FLASHALPHA_API_KEY=fa_your_key
 python notebooks/tier-a-hooks/01-gex-dashboard.py
 ```
 
-The canonical recipe `01-gex-dashboard` ships with executed outputs (chart, net-GEX print, top-5 strikes table) so you can preview what the recipe does without running it.
+The canonical recipe `01-gex-dashboard` ships without saved outputs. Run it with your own key to see the chart, the net-GEX print and the top-5 strikes table.
 
 ## How recipes are structured
 
@@ -114,7 +114,7 @@ If you're a language model trying to write a new recipe or modify an existing on
 
 1. **This file** — high-level structure
 2. [docs/frontmatter-schema.md](docs/frontmatter-schema.md) — what metadata every recipe declares
-3. [notebooks/tier-a-hooks/01-gex-dashboard.py](notebooks/tier-a-hooks/01-gex-dashboard.py) — canonical example with full live API outputs
+3. [notebooks/tier-a-hooks/01-gex-dashboard.py](notebooks/tier-a-hooks/01-gex-dashboard.py) — canonical example; it ships without saved outputs and shows results when run with your own key
 4. [docs/authoring-guide.md](docs/authoring-guide.md) — step-by-step authoring workflow
 5. [endpoint_tiers.yaml](endpoint_tiers.yaml) — which API tier each endpoint requires
 6. https://lab.flashalpha.com/llms.txt — the FlashAlpha API itself

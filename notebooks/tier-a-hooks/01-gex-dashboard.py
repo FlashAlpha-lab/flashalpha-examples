@@ -1,7 +1,7 @@
 # ---
 # slug: 01-gex-dashboard
 # title: Build a GEX Dashboard in 30 Lines
-# tier: free
+# tier: growth
 # runtime_budget_seconds: 60
 # max_api_calls: 4
 # endpoints_used:
@@ -22,7 +22,7 @@
 # > 🔑 Get a free FlashAlpha API key (5 req/day, no card):
 # >   https://flashalpha.com/profile?utm_source=github-cookbook&utm_medium=notebook&utm_campaign=01-gex-dashboard
 # >
-# > Tier required: **Free** · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FlashAlpha-lab/flashalpha-examples/blob/main/notebooks/tier-a-hooks/01-gex-dashboard.ipynb)
+# > Tier required: **Growth** · [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/FlashAlpha-lab/flashalpha-examples/blob/main/notebooks/tier-a-hooks/01-gex-dashboard.ipynb)
 
 # %% [markdown]
 # Visualize Gamma Exposure (GEX) by strike for SPY. Gamma flip, call wall, and
@@ -32,16 +32,16 @@
 import os
 
 import matplotlib
+
 matplotlib.use("Agg")  # headless-safe; remove if running interactively
 import matplotlib.pyplot as plt
 import matplotlib.ticker as mticker
-
 from flashalpha import FlashAlpha
 
 fa = FlashAlpha(os.environ["FLASHALPHA_API_KEY"])
 
 # %%
-# Fetch GEX strikes and key levels — these are the two Free-tier calls.
+# Fetch GEX strikes and key levels. Requires Growth or higher for whole-chain SPY GEX.
 gex_data = fa.gex("SPY")           # /v1/exposure/gex/SPY
 levels = fa.exposure_levels("SPY")  # /v1/exposure/levels/SPY
 

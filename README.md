@@ -6,9 +6,15 @@ Production Python recipes for gamma exposure, dealer positioning, SVI vol
 surfaces, VRP, 0DTE, and unusual flow — powered by the
 [FlashAlpha API](https://flashalpha.com).
 
-Every recipe is a **jupytext-paired** `(.py + .ipynb)` file with executed
-outputs committed. Open any recipe in Colab via its badge, or `pip install
-flashalpha` and run the `.py` directly.
+Every recipe is a **jupytext-paired** `(.py + .ipynb)` file. The notebooks ship
+without saved outputs and show results when you run them with your own key. Open
+any recipe in Colab via its badge, or `pip install flashalpha` and run the `.py`
+directly.
+
+> **Official repository.** This is the official FlashAlpha cookbook. Only repositories under
+> [github.com/FlashAlpha-lab](https://github.com/FlashAlpha-lab) are official. FlashAlpha never asks you to
+> download an archive, type an archive password, or run a program as administrator. If a copy of this
+> repository asks you to, do not run it, and [report it to GitHub](https://docs.github.com/en/communities/maintaining-your-safety-on-github/reporting-abuse-or-spam#reporting-a-repository).
 
 ```bash
 pip install flashalpha matplotlib numpy
@@ -165,7 +171,7 @@ calculator and stock quotes. Paid tiers add:
   tier** ($79/mo), with ETF and index symbols.
 - **Full-chain GEX, 0DTE and flow analytics** — from the **Growth tier** ($299/mo).
 - **Point-in-time replay since 2017, SVI vol surfaces, VRP analytics, higher-order
-  Greeks**, uncached and unlimited — the **Alpha tier** ($1,499/mo). FlashAlpha is one
+  Greeks**, computed on demand, with unlimited calls — the **Alpha tier** ($1,499/mo). FlashAlpha is one
   of the only public APIs publishing aggregate vanna and charm exposure across the
   full universe, with no look-ahead and no training-serving skew.
 
