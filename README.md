@@ -41,7 +41,7 @@ check at the top of each notebook does not count toward your daily requests.
 
 ## Catalog
 
-See [COOKBOOK.md](COOKBOOK.md) for the full catalog (added in Phase 1+).
+The recipes are in [notebooks/](notebooks/).
 
 Phase 0 ships the foundation and one canonical recipe:
 [01-gex-dashboard](notebooks/tier-a-hooks/01-gex-dashboard.ipynb).
