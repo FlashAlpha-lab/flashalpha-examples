@@ -45,7 +45,7 @@ def render_bottom_cell(fm: Frontmatter) -> str:
     return (
         "## What to try next\n"
         "\n"
-        f"- \U0001f501 Backtest this with historical replay (Alpha) → {pricing}\n"
+        f"- \U0001f501 Backtest this with historical replay (Growth and above) → {pricing}\n"
         "- \U0001f4ac Discord: https://flashalpha.com/discord\n"
         "- \U0001f4da More recipes: https://github.com/FlashAlpha-lab/flashalpha-examples\n"
         "- \U0001f916 Use with Claude/Cursor via MCP: https://flashalpha.com/docs/mcp\n"
