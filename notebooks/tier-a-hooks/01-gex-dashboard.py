@@ -91,7 +91,7 @@ print("Chart saved to gex_chart.png")
 # %% [markdown]
 # ## What to try next
 #
-# - 🔁 Backtest this with historical replay (Alpha) → https://flashalpha.com/pricing?utm_source=github-cookbook&utm_campaign=01-gex-dashboard
+# - 🔁 Backtest this with historical replay (Growth and above) → https://flashalpha.com/pricing?utm_source=github-cookbook&utm_campaign=01-gex-dashboard
 # - 💬 Discord: https://flashalpha.com/discord
 # - 📚 More recipes: https://github.com/FlashAlpha-lab/flashalpha-examples
 # - 🤖 Use with Claude/Cursor via MCP: https://flashalpha.com/docs/mcp
